@@ -5,6 +5,18 @@
 
 // 🧠 Pista: Existe array_sum para sumar y count para obtener la cantidad de elementos.
 
+$Notas=[
+ 8,
+7,
+10,
+]
 function calcularPromedio($numeros) {
-    // Tu código aquí
-}
+$suma = $nota+$nota2+$nota3;
+$promedio=$suma/3;
+};
+
+echo "Tu promedio es $promedio";
+echo "<br>";
+
+
+

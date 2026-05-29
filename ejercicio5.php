@@ -5,6 +5,12 @@
 
 //🔍 Hint: Puedes usar un bucle para iterar sobre el arreglo y sumar los elementos.
 
+$numeros = [
+    1,
+    2,
+    3,
+];
 function suma($numeros) {
-    // Tu código aquí
-}
+  $numeros++;
+};
+return $suma;
